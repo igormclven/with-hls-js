@@ -1,0 +1,8 @@
+WEBVTT
+X-TIMESTAMP-MAP=MPEGTS:720000,LOCAL:00:00:00.000
+
+00:00:00.500 --> 00:00:01.900
+Automatic quality or manual selection.
+
+00:00:02.100 --> 00:00:03.500
+The buffer adapts to download speed.

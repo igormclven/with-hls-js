@@ -1,0 +1,8 @@
+WEBVTT
+X-TIMESTAMP-MAP=MPEGTS:360000,LOCAL:00:00:00.000
+
+00:00:00.500 --> 00:00:01.900
+Video travels in four-second fragments.
+
+00:00:02.100 --> 00:00:03.500
+The player picks quality based on your network.

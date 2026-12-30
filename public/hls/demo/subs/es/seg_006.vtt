@@ -1,0 +1,8 @@
+WEBVTT
+X-TIMESTAMP-MAP=MPEGTS:2160000,LOCAL:00:00:00.000
+
+00:00:00.500 --> 00:00:01.900
+Abre el laboratorio y carga tu propia URL.
+
+00:00:02.100 --> 00:00:03.500
+Recuerda que el servidor debe permitir CORS.

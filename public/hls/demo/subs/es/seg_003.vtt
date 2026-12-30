@@ -1,0 +1,8 @@
+WEBVTT
+X-TIMESTAMP-MAP=MPEGTS:1080000,LOCAL:00:00:00.000
+
+00:00:00.500 --> 00:00:01.900
+Cambia la pista de audio cuando quieras.
+
+00:00:02.100 --> 00:00:03.500
+Los subtítulos están integrados en el manifiesto.
